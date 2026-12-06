@@ -1,3 +1,12 @@
+## [4.3.4](https://github.com/forcedotcom/dev-config/compare/4.3.3...4.3.4) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps:** bump cross-spawn from 6.0.6 to 6.0.10 ([fe6ba36](https://github.com/forcedotcom/dev-config/commit/fe6ba363bd683164f2398957dd72bb53f3ef4623))
+
+
+
 ## [4.3.3](https://github.com/forcedotcom/dev-config/compare/4.3.2...4.3.3) (2026-03-26)
 
 
